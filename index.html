@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Título da Página</title>
+</head>
+
+<body>
+    <h1>ATIVIDADE06</h1>
+    <p>QUESTÃO 01</p>
+
+<form action="q1.php" method="POST">
+    <label for="nomecompleto">Nome Completo: </label>
+    <input type="text" id="nomecompleto" name="nomecompleto" placeholder="Digite seu nome Completo " required> <br>
+
+     <label for="nomesocial">Nome de Usuário: </label>
+    <input type="text" id="nomesocial" name="nomesocial" placeholder="Digite seu nome de Usuário " required> <br>
+
+ <label for="cidade">Cidade: </label>
+    <input type="text" id="cidade" name="cidade" placeholder="Digite o nome da sua cidade " required> <br>
+
+    <label for="email">E-mail: </label>
+    <input type="email" id="email" name="email" placeholder="Digite seu email " required> <br>
+
+    <label for="profissão">Profissão: </label> <br>
+    <input type="text" id="profissão" name="profissão" placeholder="Indique sua profissão " method="get" required> <br>
+
+    <button type="submit">Enviar Para a Loja</button> <br>
+</form>
+
+<p>QUESTÃO 02</p>
+
+<form action="q2.php" method="GET">
+    <label for="nomeproduto">Nome do produto: </label>
+    <input type="text" id="nomeproduto" name="nomeproduto" placeholder="Digite o nome do produto: " required> <br>
+
+    <label for="marca">Digite a marca:</label>
+    <input type="text" id="marca" name="marca" placeholder="Digite a marca do produto: " required> <br>
+
+    <label for="Categoria">Qual a categoria: </label>
+    <input type="text" id="Categoria" name="Categoria" placeholder="Digite a categoria: " required> <br>
+
+    <button type="submit">Enviar</button>
+</form>
+
+<p>QUESTÃO 03</p>
+
+<form action="q3.php" method="POST">
+    
+<label for="nomecliente" aria-required="true">Qual o nome do cliente? </label> 
+<input id="nomecliente" name="nomecliente" placeholder="nome do cliente" required> <br>
+
+<label for="saborpizza" aria-required="true">Qual o sabor da pizza?</label>
+<input id="saborpizza" name="saborpizza" placeholder="Digite o sabor da pizza" required> <br>
+
+<label for="endereco" aria-required="true">Qual seu endereço?</label>
+<input id="endereco" name="endereco" placeholder="Digite seu endereço" required> <br>
+
+<label for="bairro" aria-required="true">Qual seu Bairro?</label>
+<input id="bairro" name="bairro" placeholder="Digite seu bairro" required> <br>
+
+<label for="referencia" aria-required="true">Indique uma referência</label>
+<input id="referencia" name="referencia" placeholder="Digite uma referência" required> <br>
+
+<button type="submit">Fazer pedido</button>
+
+<!-- aria-required seria esse label obrigatório wuelito? -->
+
+</form>
+
+<p>QUESTÃO 04</p>
+
+<form action="q4.php" method="POST">
+    <label for="nomejogador">Qual o nome do jogador?</label>
+    <input id="nomejogador" name="nomejogador" placeholder="Nome do jogador" required> <br>
+
+    <label for="nickname">Qual o seu nickname?</label>
+    <input id="nickname" name="nickname" placeholder="nickname do jogador" required> <br>
+
+    <label for="jogofav">Qual o nome do seu jogo favorito?</label>
+    <input id="jogofav" name="jogofav" placeholder="Nome do seu jogo favorito" required> <br>
+
+    <label for="equipe">Qual o nome da sua equipe?</label>
+    <input id="equipe" name="equipe" placeholder="nome de sua equipe" required> <br>
+
+    <label for="cidade">Qual o nome da sua cidade?</label>
+    <input id="cidade" name="cidade" placeholder="Nome da sua cidade" required> <br>
+
+    <button type="submit">Enviar inscrição</button>
+ 
+
+</form>
+
+</body>
+</html>
